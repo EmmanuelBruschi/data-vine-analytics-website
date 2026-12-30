@@ -135,24 +135,25 @@ export default function DataVineAnalyticsSite() {
         <section className="hero">
           <div className="wrap">
             <div className="pitch">
-              <b>Enterprise analytics consulting</b>
+                            <b>MARKETING & REVENUE ANALYTICS FOR TECH COMPANIES</b>
               <h1>
                 Know where to
                 <br />
                 <em>invest next.</em>
               </h1>
               <p>
-                We’ve built executive scorecards and prepared monthly
-                performance reviews for senior marketing leaders. At DataVine,
-                we help technology companies decide which campaigns to expand,
-                where to reach new customers and what to budget next quarter.
+                DataVine helps marketing and revenue leaders at technology
+                companies turn fragmented data into decisions they can defend.
+                We connect campaign performance to sales pipeline, build trusted
+                executive scorecards and identify where to focus the next
+                marketing dollar.
               </p>
               <div className="actions">
                 <a className="btn" href="#contact">
-                  Discuss a challenge
+                  Discuss your analytics challenge
                 </a>
                 <a className="btn light" href="#work">
-                  See examples
+                  Explore our experience
                 </a>
               </div>
             </div>
@@ -171,47 +172,38 @@ export default function DataVineAnalyticsSite() {
             <b>Enterprise analytics experience</b>
             <h2>Decisions behind the numbers</h2>
             <p className="intro">
-              These examples include work that predates DataVine.
+              Selected examples of enterprise analytics experience, including
+              work completed before DataVine.
             </p>
             <div className="grid">
               <article>
                 <h3>Should we extend the registration campaign?</h3>
                 <p>
-                  Grouping registrants by signup week revealed that late signups
-                  had much less sales pipeline per person than those who
-                  registered during peak weeks.
-                </p>
-                <p>
-                  Pipeline is the value of potential sales. Before expanding the
-                  campaign, a marketing lead would want to check who signed up
-                  and whether each group had equal time to develop sales
-                  opportunities.
+                  By comparing signup cohorts, we found that late registrants
+                  generated less sales pipeline per person than peak-week
+                  registrants. This challenged a volume-only view of campaign
+                  performance and highlighted what to validate before extending
+                  promotion: audience mix and the time available for pipeline to
+                  mature.
                 </p>
               </article>
               <article>
                 <h3>Which cities deserve a closer look?</h3>
                 <p>
-                  Three years of attendance records showed where people lived,
-                  which could be far from the city hosting the event. Comparing
-                  those home cities with estimated market size highlighted
-                  places where few potential customers had attended.
-                </p>
-                <p>
-                  The analysis informed annual planning. Local teams still
-                  needed to check the market estimates before committing budget.
+                  We compared three years of attendee home-city data with
+                  estimated market size to identify under-reached audiences,
+                  including cities far from event locations. The findings
+                  informed annual planning and gave local teams markets to
+                  validate before allocating budget.
                 </p>
               </article>
               <article>
                 <h3>Which programs need attention this morning?</h3>
                 <p>
-                  Tableau refreshed overnight from Snowflake. Each morning, a
-                  scheduled Google Apps Script pulled approved figures from
-                  Tableau into the Google Sheets workbooks used for planning.
-                </p>
-                <p>
-                  Leaders could review progress against targets using the same
-                  figures as the analysts, who spent less time assembling
-                  reports by hand.
+                  We connected overnight Snowflake/Tableau reporting to Google
+                  Sheets planning workbooks via scheduled Apps Script. Leaders
+                  could review progress against shared targets each morning,
+                  while analysts spent less time compiling reports manually.
                 </p>
               </article>
             </div>
@@ -221,15 +213,15 @@ export default function DataVineAnalyticsSite() {
           <div className="wrap split">
             <div>
               <b>Services</b>
-              <h2>What do you need your reports to tell you?</h2>
+                            <h2>Analytics services built around business decisions</h2>
               <p>
-                Start with the question you need to answer. Each service
-                describes what we’ll investigate and what you’ll take into your
-                next meeting.
+                Start with the business decision, not the dashboard. We diagnose
+                the data behind it, build the analysis or reporting you need,
+                and deliver an output your team can use and maintain.
               </p>
             </div>
             <div>
-              <h3>Data foundations</h3>
+                            <h3>Trusted data & metric foundations</h3>
               <details open>
                 <summary>Why do our dashboards disagree?</summary>
                 <p>
@@ -237,9 +229,9 @@ export default function DataVineAnalyticsSite() {
                   the filters, dates and counting rules in each report.
                 </p>
                 <p>
-                  <strong>You get</strong> a breakdown of the discrepancy,
-                  shared metric definitions and checks you can run after each
-                  refresh.
+                  <strong>You get</strong> a reconciliation report, agreed KPI
+                  definitions and repeatable quality checks so leadership can
+                  use one consistent view.
                 </p>
               </details>
               <details>
@@ -250,11 +242,12 @@ export default function DataVineAnalyticsSite() {
                   totals still agree with the originals.
                 </p>
                 <p>
-                  <strong>You get</strong> reusable SQL queries, a Tableau data
-                  source and a guide to where each field comes from.
+                  <strong>You get</strong> a validated, reusable data model
+                  linking marketing activity to sales pipeline, documented
+                  definitions and a reporting-ready dataset.
                 </p>
               </details>
-              <h3>Dashboards and automation</h3>
+                            <h3>Executive dashboards & reporting automation</h3>
               <details>
                 <summary>Can we stop rebuilding the weekly report?</summary>
                 <p>
@@ -263,12 +256,12 @@ export default function DataVineAnalyticsSite() {
                   morning.
                 </p>
                 <p>
-                  <strong>You get</strong> a scorecard that lets you move from
-                  overall performance to one program, a refresh guide and
-                  scheduled spreadsheet updates where appropriate.
+                  <strong>You get</strong> an executive scorecard with
+                  drilldowns, a scheduled refresh where appropriate, and a
+                  documented handover.
                 </p>
               </details>
-              <h3>Analysis and planning</h3>
+                            <h3>Growth analysis & investment planning</h3>
               <details>
                 <summary>What explains the gap against plan?</summary>
                 <p>
@@ -277,9 +270,10 @@ export default function DataVineAnalyticsSite() {
                   differences.
                 </p>
                 <p>
-                  <strong>You get</strong> a short executive review with charts,
-                  a clear account of what remains uncertain and the decisions
-                  worth discussing.
+                  <strong>You get</strong> an executive variance analysis
+                  identifying which programs and metrics drive the gap, the
+                  evidence behind likely causes, and the next decisions to
+                  prioritize.
                 </p>
               </details>
               <details>
@@ -292,9 +286,9 @@ export default function DataVineAnalyticsSite() {
                   opportunities to appear.
                 </p>
                 <p>
-                  <strong>You get</strong> an adjustable forecast that separates
-                  what you expect by quarter-end from the eventual total, with
-                  monthly targets and actuals.
+                  <strong>You get</strong> a scenario model with adjustable
+                  assumptions, quarter-end and longer-term pipeline estimates,
+                  and monthly targets versus actuals.
                 </p>
               </details>
               <details>
@@ -307,9 +301,9 @@ export default function DataVineAnalyticsSite() {
                   accounts explain the apparent opportunity.
                 </p>
                 <p>
-                  <strong>You get</strong> a shortlist of markets or audiences,
-                  the trade-offs behind each choice and questions to validate
-                  locally.
+                  <strong>You get</strong> a prioritized shortlist of markets or
+                  audiences, the supporting evidence and trade-offs, and the
+                  assumptions to validate before committing budget.
                 </p>
               </details>
             </div>
@@ -429,18 +423,19 @@ export default function DataVineAnalyticsSite() {
             </div>
             <div>
               <p>
-                At DataVine, we work on both sides of a reporting problem. We
-                write the SQL that brings sales and marketing records together
-                in Snowflake, then build Tableau dashboards that show leaders
-                where performance is drifting from plan.
+                We combine hands-on analytics engineering with experience
+                supporting senior marketing leaders at technology companies. We
+                connect sales and marketing data, build reliable KPI models and
+                executive scorecards, and translate performance trends into
+                actionable choices.
               </p>
               <p>
-                That combination matters when a budget decision rests on a
-                single number. We can trace it back to the records behind it,
-                explain how it was calculated and show how a different
-                assumption would change the recommendation.
+                Our work doesn’t end at the dashboard. We make the definitions,
+                assumptions and sources behind recommendations clear, so teams
+                can challenge the evidence, reuse the analysis and maintain the
+                reporting.
               </p>
-              <a href="#contact">Discuss a reporting challenge</a>
+                            <a href="#contact">Talk through your analytics priorities</a>
             </div>
           </div>
         </section>
@@ -448,34 +443,33 @@ export default function DataVineAnalyticsSite() {
           <div className="wrap split">
             <div>
               <b>Common questions</b>
-              <h2>How we keep the numbers consistent</h2>
+                            <h2>Working with DataVine</h2>
             </div>
             <div>
               <details open>
-                <summary>How can one sale get counted twice?</summary>
+                                <summary>What is the best way to start?</summary>
                 <p>
-                  If two people from one company attend an event, the same sales
-                  opportunity can appear on both attendance records. We check
-                  what each row represents and compare account totals before and
-                  after combining the data.
+                  We start with the decision you need to make, your reporting
+                  challenges and the data available. We then propose a focused
+                  scope, deliverables and a realistic timeline before any work
+                  begins.
                 </p>
               </details>
               <details>
-                <summary>Is this year really behind last year?</summary>
+                                <summary>Can you work with our existing data and BI tools?</summary>
                 <p>
-                  If this year’s event took place a month ago, we compare it
-                  with last year’s results at the same point. An extra two
-                  months of sales follow-up can make last year look stronger
-                  even when this year is on pace.
+                  Yes. We assess your current warehouse, reporting stack and
+                  workflows before recommending changes. Where practical, we
+                  build on the systems your team already uses.
                 </p>
               </details>
               <details>
-                <summary>Does a blank field mean zero?</summary>
+                                <summary>What do we get at the end of an engagement?</summary>
                 <p>
-                  A confirmed zero means someone measured the result and found
-                  none. A blank can mean the data hasn’t arrived or the measure
-                  doesn’t apply. We keep those cases separate so an incomplete
-                  update doesn’t look like a drop in performance.
+                  A deliverable scoped to your goals, such as a reconciled KPI
+                  model, executive scorecard or planning analysis, plus
+                  documented assumptions and handover guidance so your team can
+                  keep using it.
                 </p>
               </details>
             </div>
@@ -487,8 +481,9 @@ export default function DataVineAnalyticsSite() {
               <b>Get in touch</b>
               <h2>What decision are you trying to make?</h2>
               <p>
-                A few sentences are enough. We’ll reply by email with a
-                suggested approach and what we could deliver.
+                Tell us what you need to decide, where your reporting falls
+                short, and your timing. We’ll suggest a focused next step and
+                the deliverables that could help.
               </p>
               <a href="mailto:datavine.analytics@gmail.com">
                 datavine.analytics@gmail.com
@@ -518,14 +513,14 @@ export default function DataVineAnalyticsSite() {
                 />
               </label>
               <label>
-                Where does your reporting fall short?
+                What decision or analytics challenge do you need help with?
                 <textarea name="message" rows="4" required></textarea>
               </label>
               <p className="privacy">
                 Please leave out confidential figures and customer details.
               </p>
               <button disabled={sending} className="btn">
-                Send message
+                Discuss my analytics challenge
               </button>
               <div role="status">{status}</div>
             </form>
